@@ -6,6 +6,7 @@ module alu
         parameter int unsigned DATA_WIDTH = 8
 ) (
         input   alu_fn_e                  alu_fn_i,
+        
         input   logic [DATA_WIDTH-1:0]    data1_i,
         input   logic [DATA_WIDTH-1:0]    data2_i,
 

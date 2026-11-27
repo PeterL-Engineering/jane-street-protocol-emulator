@@ -5,6 +5,7 @@ module clk_div #(
 ) (
         input   logic                   clk,
         input   logic                   rst_n,
+        
         input   logic                   enable_i,
         input   logic [DIV_WIDTH-1:0]   clk_config_i,
 

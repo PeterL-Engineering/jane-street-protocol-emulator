@@ -8,6 +8,7 @@ module register_file #(
         input   logic                           clk,
         input   logic                           rst_n,
         input   logic                           we,
+        
         input   logic   [ADDR_WIDTH-1:0]        read_addr1_i,
         input   logic   [ADDR_WIDTH-1:0]        read_addr2_i,
         input   logic   [ADDR_WIDTH-1:0]        write_addr_i,
