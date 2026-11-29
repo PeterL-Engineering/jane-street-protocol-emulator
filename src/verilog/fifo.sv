@@ -26,6 +26,8 @@ module fifo #(
 // Signal Declaration
 // ------------------------------------------------------------------
 
+        localparam PTR_WIDTH = $clog2(DEPTH);
+
         logic [DEPTH-1:0]       read_ptr;
         logic [DEPTH-1:0]       write_ptr;
 
@@ -41,7 +43,7 @@ module fifo #(
                         .rst_n          (rst_n),
                         .we             (),
                         .data_i         (),
-                        .data_o         (),
+                        .data_o         ()
                 );
         end
 // ------------------------------------------------------------------
@@ -50,14 +52,18 @@ module fifo #(
 
         always_ff @(posedge clk or negedge rst_n) begin
                 if (!rst_n) begin
-                end else if (flush_i) begin
-                end else if (push_i) begin 
+                end else if (!full_o) begin
+                        if begin
+                        end else if (push_i) begin
+                        end
                 end
         end
 
 // ------------------------------------------------------------------
 // Pop Logic
 // ------------------------------------------------------------------
+
+        always_ff @(posedge clk)
 
 // ------------------------------------------------------------------
 // Output Assignment
